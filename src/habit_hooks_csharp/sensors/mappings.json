@@ -1,0 +1,4 @@
+[
+  { "DiagnosticId": "CA1502", "Smell": "high-complexity" },
+  { "DiagnosticId": "CA1505", "Smell": "high-complexity" }
+]

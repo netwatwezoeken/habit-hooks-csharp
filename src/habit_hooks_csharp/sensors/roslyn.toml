@@ -1,0 +1,8 @@
+# Roslyn diagnostics sensor.
+#
+# Runs the `diagnostic-hooks` dotnet tool over the scoped files, then pipes
+# its flat JSON output through a jq that groups diagnostics into Habit Hooks
+# findings. Which diagnostics to report (and what smell each maps to) is
+# driven by mappings.json, which lives next to this file.
+
+argv = ["${detector:dotnet}", "${dir}/roslyn-findings.cs", "${files}", "--mappings", "${dir}/mappings.json"]
